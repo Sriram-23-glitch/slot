@@ -24,10 +24,105 @@ Add your timetable using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Time Table</title>
+</head>
+<body>
 
+    <h2 align="center">SAVEETHA ENGINEERING COLLEGE</h2>
+    <h3 align="center">SLOT TIME TABLE - S. Sriram (26004562)</h3>
+
+    <table border="1" cellpadding="8" cellspacing="0" align="center">
+        <tr bgcolor="#e0e0e0">
+            <th>Day / Time</th>
+            <th>8-10</th>
+            <th>10-12</th>
+            <th>12-1</th>
+            <th>1-3</th>
+            <th>3-5</th>
+        </tr>
+        <tr>
+            <td>MONDAY</td>
+            <td>Python</td>
+            <td>HTML</td>
+            <td rowspan="6" align="center">LUNCH</td>
+            <td>MySQL</td>
+            <td>Maths</td>
+        </tr>
+        <tr>
+            <td>TUESDAY</td>
+            <td>Maths</td>
+            <td>MySQL</td>
+            <td>Free Slot</td>
+            <td>Python</td>
+        </tr>
+        <tr>
+            <td>WEDNESDAY</td>
+            <td>HTML</td>
+            <td>Maths</td>
+            <td>Python</td>
+            <td>Free Slot</td>
+        </tr>
+        <tr>
+            <td>THURSDAY</td>
+            <td>MySQL</td>
+            <td>Python</td>
+            <td>HTML</td>
+            <td>Maths</td>
+        </tr>
+        <tr>
+            <td>FRIDAY</td>
+            <td>Maths</td>
+            <td>HTML</td>
+            <td>Free Slot</td>
+            <td>MySQL</td>
+        </tr>
+        <tr>
+            <td>SATURDAY</td>
+            <td>Python</td>
+            <td>Free Slot</td>
+            <td>Maths</td>
+            <td>HTML</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <table border="1" cellpadding="6" cellspacing="0" align="center">
+        <tr bgcolor="#e0e0e0">
+            <th>Course Code</th>
+            <th>Course Name</th>
+        </tr>
+        <tr>
+            <td>CS101</td>
+            <td>Python</td>
+        </tr>
+        <tr>
+            <td>CS102</td>
+            <td>HTML</td>
+        </tr>
+        <tr>
+            <td>CS103</td>
+            <td>MySQL</td>
+        </tr>
+        <tr>
+            <td>MA101</td>
+            <td>Maths</td>
+        </tr>
+        <tr>
+            <td>FS101</td>
+            <td>Free Slot</td>
+        </tr>
+    </table>
+
+</body>
+</html>
 
 ## OUTPUT
 
+<img width="2688" height="1512" alt="exp3" src="https://github.com/user-attachments/assets/e69901c9-ed77-478c-b8f0-6b02b2c68822" />
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
